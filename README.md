@@ -10,24 +10,27 @@
   <b>Full Stack Developer</b><br>
   Java • Spring Boot • React • Node.js • Hibernate • MySQL • Kafka • REST APIs • Kubernetes • Azure DevOps
 </p>
+
 <br>
+
 <p align="center" style="margin-bottom:25px;">
   <a href="https://portfolio-website-cxq.pages.dev/">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-66b2ff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
   </a>
 </p>
+
 <br>
 
 ### About Me
 
 <br>
 
-Building Social Media and Journal Applications using Spring Boot
-Building modern web applications using React and Node.js
-Working with DevOps & Cloud tools (Azure DevOps, Kubernetes, Jenkins)
-Exploring Monitoring & Observability (Prometheus, Grafana)
-Passionate about clean architecture and efficient backend design
-Reach me at **rajat.k.singh1209@gmail.com**
+- Building **Social Media** and **Journal Applications** using Spring Boot
+- Building modern **web applications** using React and Node.js
+- Working with **DevOps & Cloud tools** (Azure DevOps, Kubernetes, Jenkins)
+- Exploring **Monitoring & Observability** (Prometheus, Grafana)
+- Passionate about **clean architecture** and **efficient backend design**
+- Reach me at **rajat.k.singh1209@gmail.com**
 
 <br>
 
